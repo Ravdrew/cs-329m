@@ -28,6 +28,7 @@ Check out `experiment-prep`, run the viewer (`cd viewer && npm ci && npm run dev
 
 ## Still open
 
-- The Q2/Q3 numbers on the results slides are being checked against `experiments/main/results/` (pushed 2026-11-30). The `[VERIFY]` placeholders come off once they match.
+- ~~Q2/Q3 numbers~~: checked against `experiments/main/results/*/summary.csv` on `experiment-prep` (2026-11-30). All slide values match; the `[VERIFY]` placeholders are gone. Haiku's two graph-tool rows changed to 0.874 and 0.888 once the last runs finished.
+- Strict precision is higher than tolerant on the Q1 slide; nobody has a sourced explanation yet (see qa-prep).
 - Keep or cut the live demo: decide after one timed read-aloud.
 - Pick one speaker and one screen-sharer.

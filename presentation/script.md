@@ -33,7 +33,7 @@ For Q1 we scored both builders against a reference graph we built by hand. Under
 For the agent runs we used 20 real Cal.com pull requests, graded by their own hidden tests. Every agent gets the PR description and a spec, which lists the interfaces the tests call, so even the control is far more than a one-line prompt. We ran seven inputs, three repeats, two models. Sonnet is near its ceiling: every input passes 91 to 95 percent of the fair tests. Haiku spreads out: every extra input scores above the control, the graph edit in the prompt by the most, about 9 points, though much of that is one task. Against prose intent, the graph edit's gap isn't clear, and the graph tools gave no clear gain.
 
 ## 10. Takeaways
-What worked: a real-PR benchmark, inputs drafted without the solution, and over 800 scored runs. What didn't: graph tools, and any extra input for Sonnet. And we picked tasks that suit graph edits, which favours us. What we learned: Sonnet's control already passes 92 percent, partly because the spec names the functions and paths the tests check, so the "where" is given away. Next, we want tasks that leave the location out, and a study with developers. Thank you.
+What worked: a real-PR benchmark, inputs drafted without the solution, and 840 scored runs. What didn't: graph tools, and any extra input for Sonnet. And we picked tasks that suit graph edits, which favours us. What we learned: Sonnet's control already passes 92 percent, partly because the spec names the functions and paths the tests check, so the "where" is given away. Next, we want tasks that leave the location out, and a study with developers. Thank you.
 
 ## 11. References
 [Go back to the results chart for questions.]
