@@ -1,0 +1,54 @@
+condition          tier1  t1-solved tier1+2  f2p   resolved  $/run  min  tools graph recall
+prose              0.815   0.533     0.728 0.661   0.217     0.12   5.6  38.7   0.0 0.75
+prose-brief        0.887   0.583     0.793 0.708   0.250     0.13   6.1  39.8   0.0 0.75
+prose-intent       0.875   0.517     0.780 0.695   0.150     0.19   8.0  42.9   0.0 0.77
+text@fresh-brief   0.904   0.600     0.771 0.695   0.250     0.19   5.3  33.2   0.0 0.76
+text@fresh         0.910   0.633     0.786 0.698   0.217     0.22   5.3  35.8   0.0 0.77
+tool@fresh-brief   0.874   0.583     0.782 0.695   0.200     0.10   5.1  36.2   1.4 0.76
+tool@fresh         0.888   0.567     0.757 0.672   0.183     0.13   7.1  38.4   1.1 0.75
+
+Paired by task (macro over 20 tasks, tier-1 pass rate):
+prose-brief       vs prose             t1: +0.072  95% CI [0.003, 0.182]  better/worse/tie tasks 6/3/11
+prose-intent      vs prose             t1: +0.059  95% CI [-0.029, 0.179]  better/worse/tie tasks 8/6/6
+prose-intent      vs prose-brief       t1: -0.012  95% CI [-0.056, 0.021]  better/worse/tie tasks 4/5/11
+text@fresh        vs prose             t1: +0.094  95% CI [0.009, 0.214]  better/worse/tie tasks 10/4/6
+tool@fresh        vs prose             t1: +0.073  95% CI [-0.031, 0.207]  better/worse/tie tasks 7/5/8
+text@fresh        vs prose-intent      t1: +0.035  95% CI [-0.008, 0.110]  better/worse/tie tasks 6/3/11
+tool@fresh        vs prose-intent      t1: +0.013  95% CI [-0.072, 0.134]  better/worse/tie tasks 4/8/8
+text@fresh-brief  vs prose-brief       t1: +0.017  95% CI [-0.043, 0.101]  better/worse/tie tasks 4/4/12
+tool@fresh-brief  vs prose-brief       t1: -0.013  95% CI [-0.054, 0.018]  better/worse/tie tasks 5/4/11
+text@fresh        vs text@fresh-brief  t1: +0.005  95% CI [-0.044, 0.053]  better/worse/tie tasks 7/6/7
+tool@fresh        vs tool@fresh-brief  t1: +0.014  95% CI [-0.069, 0.136]  better/worse/tie tasks 2/7/11
+tool@fresh        vs text@fresh        t1: -0.021  95% CI [-0.076, 0.033]  better/worse/tie tasks 5/8/7
+tool@fresh-brief  vs text@fresh-brief  t1: -0.030  95% CI [-0.141, 0.035]  better/worse/tie tasks 6/1/13
+
+Same on tier1-solved (all tier-1 tests pass):
+prose-intent      vs prose             t1res: -0.017  95% CI [-0.217, 0.167]  better/worse/tie tasks 5/5/10
+tool@fresh        vs prose             t1res: +0.033  95% CI [-0.150, 0.217]  better/worse/tie tasks 6/5/9
+tool@fresh        vs prose-intent      t1res: +0.050  95% CI [-0.100, 0.217]  better/worse/tie tasks 4/4/12
+tool@fresh-brief  vs prose-brief       t1res: +0.000  95% CI [-0.133, 0.133]  better/worse/tie tasks 3/3/14
+
+Per task tier-1 pass rate (mean of 3 repeats):
+task          proseprose-briefprose-intentext@-brief      text@tool@-brief      tool@   n_t1
+19626          1.00       1.00       1.00       0.94       1.00       1.00       1.00    6
+19997          0.83       1.00       1.00       1.00       1.00       1.00       1.00    2
+20646          0.17       0.22       0.28       0.22       0.28       0.28       0.33    12
+22024          0.00       1.00       1.00       1.00       1.00       1.00       1.00    2
+24124          0.96       0.96       0.93       0.96       0.94       0.96       0.96    23
+24207          0.90       0.86       0.86       0.86       0.81       0.86       0.76    7
+24324          0.33       0.33       0.00       1.00       0.67       0.00       1.00    1
+24465          1.00       1.00       1.00       1.00       1.00       1.00       1.00    7
+24880          0.97       0.94       1.00       0.97       1.00       0.97       0.97    11
+25313          0.83       0.90       0.90       0.87       0.90       0.87       0.87    10
+25315          0.72       0.94       0.94       0.67       1.00       0.83       0.72    6
+26039          0.83       0.82       0.91       0.82       0.88       0.85       0.82    22
+26217          0.80       0.80       0.90       0.90       0.95       0.92       0.87    20
+27088          1.00       1.00       1.00       1.00       1.00       1.00       1.00    6
+27192          1.00       1.00       1.00       1.00       1.00       1.00       1.00    10
+27208          1.00       1.00       1.00       1.00       1.00       1.00       0.67    5
+27378          0.97       0.97       0.96       1.00       0.99       1.00       1.00    23
+27405          1.00       1.00       0.88       1.00       0.92       1.00       0.88    25
+27428          1.00       1.00       1.00       1.00       1.00       1.00       1.00    22
+30354          0.98       1.00       0.94       0.88       0.86       0.96       0.92    17
+
+Not completed: 27208 tool@fresh r1 limit

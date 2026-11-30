@@ -1,0 +1,42 @@
+Tier 2 (11 tasks with tier-2 tests)
+prose              0.345
+prose-brief        0.297
+prose-intent       0.260
+text@fresh-brief   0.288
+text@fresh         0.375
+tool@fresh-brief   0.276
+tool@fresh         0.281
+
+per task:
+task             prose  prose-brief prose-intent  text@-brief   text@fresh  tool@-brief   tool@fresh
+19997             0.67         0.33         0.00         0.33         0.67         0.33         0.00
+20646             0.19         0.14         0.43         0.24         0.24         0.10         0.14
+24124             0.11         0.11         0.11         0.11         0.11         0.11         0.11
+24324             0.11         0.00         0.11         0.00         0.22         0.00         0.22
+24880             1.00         1.00         1.00         0.87         0.87         0.87         1.00
+25313             0.10         0.10         0.10         0.10         0.10         0.10         0.10
+26217             0.00         0.00         0.00         0.00         0.00         0.00         0.00
+27088             0.00         0.08         0.25         0.13         0.42         0.00         0.29
+27208             1.00         1.00         0.33         1.00         1.00         1.00         0.67
+27428             0.00         0.00         0.00         0.00         0.00         0.00         0.00
+30354             0.61         0.50         0.53         0.39         0.50         0.53         0.56
+
+Paired by task, tier 2:
+prose-brief       vs prose          -0.047 95% CI [-0.114, 0.006] better/worse 1/4
+prose-intent      vs prose          -0.084 95% CI [-0.259, 0.067] better/worse 2/3
+text@fresh        vs prose          +0.030 95% CI [-0.038, 0.120] better/worse 3/2
+tool@fresh        vs prose          -0.064 95% CI [-0.216, 0.061] better/worse 2/4
+text@fresh        vs prose-intent   +0.115 95% CI [-0.032, 0.289] better/worse 4/3
+tool@fresh        vs prose-intent   +0.021 95% CI [-0.064, 0.105] better/worse 4/1
+text@fresh-brief  vs prose-brief    -0.010 95% CI [-0.046, 0.025] better/worse 2/2
+tool@fresh-brief  vs prose-brief    -0.022 95% CI [-0.051, 0.003] better/worse 1/3
+
+Tool calls per run (all tools), and graph-tool calls per run
+condition          runs  min  p25 median  p75  p90  max  mean | graph mean
+prose                60    4    7    8   11   19   38   10.3 | 0.00
+prose-brief          60    3    6    8   12   21   49   11.0 | 0.00
+prose-intent         60    3    7   10   13   23   35   11.2 | 0.00
+text@fresh-brief     60    3    6    8   11   17   37    9.9 | 0.00
+text@fresh           60    3    7    9   13   19   37   10.6 | 0.00
+tool@fresh-brief     60    5    6    9   12   20   35   10.3 | 1.00
+tool@fresh           60    3    7   10   14   22   42   12.0 | 1.02
