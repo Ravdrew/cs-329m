@@ -7,7 +7,7 @@ The deck itself is a Google Slides file; its link is in the team chat and is del
 
 | File | What it is |
 |---|---|
-| `script.md` | The speaker script, one section per main slide (11). The speaker notes in the deck are copied from it, so **edit here first** and then update the notes. About 600 spoken words: roughly 4.3 min at 140 wpm, plus a demo of 25 s at most. Bracketed lines are stage directions, not spoken. |
+| `script.md` | The speaker script, one section per main slide (12). The speaker notes in the deck are copied from it, so **edit here first** and then update the notes. About 617 spoken words: roughly 4.4 min at 140 wpm, plus a demo of 25 s at most and handoffs, so about 5:00. No slack: rehearse with a stopwatch. Bracketed lines are stage directions, not spoken. |
 | `qa-prep.md` | Likely questions with sourced answers. "ASK" means nobody has a sourced answer yet, so don't improvise one on stage. |
 | `check_deck.sh` | Run it on the exported .pptx before submitting: `presentation/check_deck.sh deck.pptx`. It fails if any `[VERIFY …]` placeholder is left or slide 1 lacks "Team 17". |
 
@@ -20,7 +20,7 @@ We build a component graph of Cal.com that a developer can edit to describe a ch
 
 ## Deck structure
 
-The 11 main slides follow the course's required order: title, motivation, stating intent (#24324), related work, pipeline, worked example, demo (with a backup screenshot), Q1 results, Q2/Q3 dot plot, takeaways, references. The backup slides for Q&A follow a "Backup slides" divider.
+The 12 main slides follow the course's required order: title, motivation, stating intent (#24324), related work, pipeline, worked example, demo (with a backup screenshot), Q1 results, **one PR, seven inputs** (#24324's actual input under each condition, quoted from the prompts `make_prompt.py` builds), Q2/Q3 dot plot, takeaways, references. The backup slides for Q&A follow a "Backup slides" divider.
 
 ## Demo (if we keep it)
 
@@ -29,6 +29,8 @@ Check out `experiment-prep`, run the viewer (`cd viewer && npm ci && npm run dev
 ## Still open
 
 - ~~Q2/Q3 numbers~~: checked against `experiments/main/results/*/summary.csv` on `experiment-prep` (2026-11-30). All slide values match; the `[VERIFY]` placeholders are gone. Haiku's two graph-tool rows changed to 0.874 and 0.888 once the last runs finished.
-- Strict precision is higher than tolerant on the Q1 slide; nobody has a sourced explanation yet (see qa-prep).
+- ~~Strict vs tolerant precision~~: explained in qa-prep (tolerant counts a wrong edge between merged nodes as every pair it spans).
+- Caveat now in the slide 10 notes and qa-prep: the graph-in-prompt inputs also carry the whole graph (~4,800 words), so their gain can't yet be put down to the edit itself.
+- **Opus results:** the chat mentions Opus runs on 11-29, but `experiment-prep` (5092198) has only Sonnet and Haiku. Are there Opus results to push, and do we want them in the talk?
 - Keep or cut the live demo: decide after one timed read-aloud.
-- Pick one speaker and one screen-sharer.
+- Pick the speaker (one per group; Andres offered) and the screen-sharer.
