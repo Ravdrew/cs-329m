@@ -7,7 +7,7 @@ The deck itself is a Google Slides file; its link is in the team chat and is del
 
 | File | What it is |
 |---|---|
-| `script.md` | The speaker script, one section per main slide (12). The speaker notes in the deck are copied from it, so **edit here first** and then update the notes. About 617 spoken words: roughly 4.4 min at 140 wpm, plus a demo of 25 s at most and handoffs, so about 5:00. No slack: rehearse with a stopwatch. Bracketed lines are stage directions, not spoken. |
+| `script.md` | The speaker script, one section per main slide (12). The speaker notes in the deck are copied from it, so **edit here first** and then update the notes. About 619 spoken words: roughly 4.4 min at 140 wpm, plus a demo of 25 s at most and handoffs, so about 5:00. No slack: rehearse with a stopwatch. Bracketed lines are stage directions, not spoken. |
 | `qa-prep.md` | Likely questions with sourced answers. "ASK" means nobody has a sourced answer yet, so don't improvise one on stage. |
 | `check_deck.sh` | Run it on the exported .pptx before submitting: `presentation/check_deck.sh deck.pptx`. It fails if any `[VERIFY …]` placeholder is left or slide 1 lacks "Team 17". |
 

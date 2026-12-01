@@ -5,7 +5,7 @@ Each section is the notes for one slide. Bracketed lines are stage directions, n
 Target: about 700 spoken words, which is about 5 minutes at 140 words a minute.
 
 ## 1. Title
-We're Team 17. We built a graph of a real codebase, Cal.com, that a developer can edit to describe a change, and we tested whether coding agents do better with that edit than with prose.
+We're Team 17. We built a graph of Cal.com, a real open-source scheduling app, that a developer can edit to describe a change, and we tested whether coding agents do better with that edit than with prose.
 
 ## 2. Motivation
 Two problems motivate this. Understanding code is most of the job: in Xia and colleagues' field study of 78 professional developers, 58 percent of their time went to program comprehension. And to hand a change to an agent, you either write a spec so detailed it's programming, or type a one-liner and let it guess. We test the second problem.
