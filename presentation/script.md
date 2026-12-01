@@ -22,8 +22,7 @@ We keep a component graph of the repository as a YAML file. Q1: which builder ma
 ## 6. Worked example
 Here's 24324 as a graph edit: green is new, amber is changed, grey is already there. The edge from reportBooking to the cancel endpoint is exactly the wiring a short prompt leaves out.
 
-## 7. Demo (backup screenshot: the viewer)
-[Live demo, 25 seconds at most. Before the talk: check out the experiment-prep branch, run the viewer (cd viewer && npm ci && npm run dev), then use Open… to load graphs/edits-fresh/24324/edit.yaml. The ?graph= URL only serves files at the top level of graphs/, so use Open…. On stage: click "Bookings tRPC router", which is marked modify, to show its note to the agent and the new nodes around it. If anything stalls, stay on this slide; it's a screenshot of the same view.]
+## 7. The viewer (screenshot)
 Here's the same pull request in our viewer. The router is marked modify, with a note to the agent, and the new dialog, access service and report model hang off it.
 
 ## 8. Q1 results
